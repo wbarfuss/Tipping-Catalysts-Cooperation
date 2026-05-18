@@ -1,12 +1,14 @@
 # Natural tipping dynamics as catalysts of human cooperation
 
+[![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.20276553.svg)](https://doi.org/10.5281/zenodo.20276553)
+
 **Supplementary code and analysis**
 
 Wolfram Barfuss, Jonathan F. Donges, Matthias Bethge, and Simon A. Levin
 
 > **Paper:** Accepted for publication in Ecological Economics (2026) <!-- Add DOI -->
 
----
+
 
 ## Overview
 
@@ -76,7 +78,6 @@ quarto render
 
 Output is written to `__output/Supplementary-Information.pdf`. Requires [Quarto](https://quarto.org) and a LaTeX distribution (e.g. [TinyTeX](https://yihui.org/tinytex/)).
 
----
 
 ## Data sources
 
