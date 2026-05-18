@@ -1,0 +1,36 @@
+# ===== Quarto build output =====
+__output/
+_output/
+.quarto/
+
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyc
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+.jupyter/
+
+# ===== IDE / Editor =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ===== OS X =====
+.DS_Store
+Thumbs.db
+
+# ===== nbdev =====
+# (usually _code/ is committed as auto-exported, but cache can be ignored)
+.nbdev/
+
